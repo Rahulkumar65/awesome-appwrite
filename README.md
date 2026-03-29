@@ -553,4 +553,3 @@ Share your apps here! Submit a pull request!
 You can also find the [Appwrite Topic on GitHub](https://github.com/topics/appwrite)!
 
 - [DEV Community](https://dev.to/appwrite)
-- Rahul Kumar 🚀 — Learning Open Source Contribution
